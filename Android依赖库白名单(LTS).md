@@ -1,4 +1,4 @@
-### androidx
+### AndroidX
 * fragment 
 
 `implementation "androidx.fragment:fragment:1.3.1"`
@@ -6,7 +6,7 @@
 
 `implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'`
 
-### reactivex
+### ReactiveX
 * rxjava3
 ```
 implementation 'io.reactivex.rxjava3:rxandroid:3.0.0'
