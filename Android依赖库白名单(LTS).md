@@ -2,6 +2,9 @@
 * fragment 
 
 `implementation "androidx.fragment:fragment:1.3.3"`
+
+[参考](https://developer.android.google.cn/guide/fragments)
+
 * lifecycle
 
 绑定，数据变化通知
@@ -15,6 +18,7 @@
     // Lifecycles only (without ViewModel or LiveData)
     implementation "androidx.lifecycle:lifecycle-runtime:$lifecycle_version"
 ```
+[参考](https://developer.android.google.cn/topic/libraries/architecture/livedata)
 * androidx.paging
 
 分页库，动态加载数据（微博，今日头条既视感）
@@ -24,39 +28,56 @@
     // optional - RxJava3 support
     implementation "androidx.paging:paging-rxjava3:$paging_version"
 ```
-
+[参考](https://developer.android.google.cn/topic/libraries/architecture/paging/v3-overview)
 ### ReactiveX
 * rxjava3
 ```
 implementation 'io.reactivex.rxjava3:rxandroid:3.0.0'
 implementation 'io.reactivex.rxjava3:rxjava:3.0.2'
 ```
-[参考](https://github.com/ReactiveX/RxJava)
+[Github](https://github.com/ReactiveX/RxJava)
+[站点](http://reactivex.io/)
 
 ### 日志库
 * Logger
 ```
 implementation 'com.orhanobut:logger:2.2.0'
 ```
+[Github](https://github.com/orhanobut/logger)
 ### HTTP
 * OkHttp
 ```
 implementation "com.squareup.okhttp3:okhttp:4.9.0"
 ```
+[Github](https://github.com/square/okhttp)
+[站点](https://square.github.io/okhttp/)
+* Retrofit
+```
+implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+implementation "com.squareup.retrofit2:adapter-rxjava3:2.9.0"
+```
+[Github](https://github.com/square/retrofit)
+[站点](https://square.github.io/retrofit/)
+
 ### Json
 * Gson
 ```
 implementation 'com.google.code.gson:gson:2.8.6'
 ```
-### 图片
+[Github](https://github.com/google/gson)
+### 图片操作
 * Glide
 ```
 implementation 'com.github.bumptech.glide:glide:4.12.0'
 ```
+[Github](https://github.com/bumptech/glide)
+[站点](https://bumptech.github.io/glide/)
 
 ### 依赖注入
 
 ### 第三方杂项
-* ndroid-serialport
+* android-serialport
 
 `implementation 'com.licheedev:android-serialport:2.1.2'`
+[Github](https://github.com/licheedev/Android-SerialPort-API)
