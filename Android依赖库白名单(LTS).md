@@ -76,6 +76,7 @@ implementation 'com.github.bumptech.glide:glide:4.12.0'
 
 ## 依赖注入
 * Hilt
+
 在project的build.gradle
 ```groovy
 dependencies {
