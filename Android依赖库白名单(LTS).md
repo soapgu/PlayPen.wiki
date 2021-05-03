@@ -75,7 +75,26 @@ implementation 'com.github.bumptech.glide:glide:4.12.0'
 [站点](https://bumptech.github.io/glide/)
 
 ## 依赖注入
+* Hilt
+在project的build.gradle
+```groovy
+dependencies {
+        //...
+        classpath 'com.google.dagger:hilt-android-gradle-plugin:2.35.1'
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+    }
+```
+在app的build.gradle
 
+```groovy
+dependencies {
+    //...
+    implementation "com.google.dagger:hilt-android:2.35.1"
+    annotationProcessor "com.google.dagger:hilt-android-compiler:2.35.1"
+}
+```
+[Github](https://github.com/google/dagger)
 ## 第三方杂项
 ### 串口
 * android-serialport
