@@ -100,6 +100,7 @@ dependencies {
 ### 串口
 * android-serialport
 
+已转为本地引用
 `implementation 'com.licheedev:android-serialport:2.1.2'`
 
 [Github](https://github.com/licheedev/Android-SerialPort-API)
@@ -113,7 +114,6 @@ implementation "com.google.zxing:core:3.4.1"
 
 
 ***
-待选
 
 ### 工具类
 ```
