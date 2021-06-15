@@ -81,7 +81,7 @@ implementation 'com.github.bumptech.glide:glide:4.12.0'
 ```groovy
 dependencies {
         //...
-        classpath 'com.google.dagger:hilt-android-gradle-plugin:2.35.1'
+        classpath 'com.google.dagger:hilt-android-gradle-plugin:2.37'
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files
     }
@@ -91,8 +91,8 @@ dependencies {
 ```groovy
 dependencies {
     //...
-    implementation "com.google.dagger:hilt-android:2.35.1"
-    annotationProcessor "com.google.dagger:hilt-android-compiler:2.35.1"
+    implementation "com.google.dagger:hilt-android:2.37"
+    annotationProcessor "com.google.dagger:hilt-android-compiler:2.37"
 }
 ```
 [Github](https://github.com/google/dagger)
