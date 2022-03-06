@@ -1,7 +1,7 @@
 ## AndroidX
 * fragment 
 
-`implementation "androidx.fragment:fragment:1.3.3"`
+`implementation "androidx.fragment:fragment:1.4.1"`
 
 [参考](https://developer.android.google.cn/guide/fragments)
 
@@ -33,7 +33,7 @@
 * rxjava3
 ```
 implementation 'io.reactivex.rxjava3:rxandroid:3.0.0'
-implementation 'io.reactivex.rxjava3:rxjava:3.0.2'
+implementation 'io.reactivex.rxjava3:rxjava:3.1.1'
 ```
 [Github](https://github.com/ReactiveX/RxJava)
 [站点](http://reactivex.io/)
@@ -81,7 +81,7 @@ implementation 'com.github.bumptech.glide:glide:4.12.0'
 ```groovy
 dependencies {
         //...
-        classpath 'com.google.dagger:hilt-android-gradle-plugin:2.37'
+        classpath 'com.google.dagger:hilt-android-gradle-plugin:2.41'
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files
     }
@@ -91,8 +91,8 @@ dependencies {
 ```groovy
 dependencies {
     //...
-    implementation "com.google.dagger:hilt-android:2.37"
-    annotationProcessor "com.google.dagger:hilt-android-compiler:2.37"
+    implementation "com.google.dagger:hilt-android:2.41"
+    annotationProcessor "com.google.dagger:hilt-android-compiler:2.41"
 }
 ```
 [Github](https://github.com/google/dagger)
