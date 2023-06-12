@@ -47,7 +47,7 @@ implementation 'com.orhanobut:logger:2.2.0'
 ## HTTP
 * OkHttp
 ```
-implementation "com.squareup.okhttp3:okhttp:4.9.0"
+implementation "com.squareup.okhttp3:okhttp:4.9.3"
 ```
 [Github](https://github.com/square/okhttp)
 [站点](https://square.github.io/okhttp/)
